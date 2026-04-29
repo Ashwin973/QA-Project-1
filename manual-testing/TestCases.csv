@@ -1,0 +1,53 @@
+Test Case ID,Module,Description,Steps,Expected Result,Priority,Status
+TC001,Login,Verify login with valid credentials,1. Navigate to URL. 2. Enter 'Admin' username. 3. Enter 'admin123' password. 4. Click Login.,User should be redirected to the Dashboard.,High,Pass
+TC002,Login,Verify login with invalid username,1. Navigate to URL. 2. Enter 'WrongUser' username. 3. Enter 'admin123' password. 4. Click Login.,Error 'Invalid credentials' should be displayed.,High,Pass
+TC003,Login,Verify login with invalid password,1. Navigate to URL. 2. Enter 'Admin' username. 3. Enter 'WrongPass' password. 4. Click Login.,Error 'Invalid credentials' should be displayed.,High,Pass
+TC004,Login,Verify login with empty username,1. Navigate to URL. 2. Leave username empty. 3. Enter 'admin123' password. 4. Click Login.,Error 'Required' should be displayed.,Medium,Pass
+TC005,Login,Verify login with empty password,1. Navigate to URL. 2. Enter 'Admin' username. 3. Leave password empty. 4. Click Login.,Error 'Required' should be displayed.,Medium,Pass
+TC006,Login,Verify 'Forgot Password' link visibility,1. Navigate to URL.,Link 'Forgot your password?' is visible.,Low,Pass
+TC007,Login,Verify logout functionality,1. Login to app. 2. Click User Profile (top right). 3. Click Logout.,User should be redirected back to Login page.,High,Pass
+TC008,Login,Verify password field masking,1. Enter characters in password field.,Characters should be masked (dots/asterisks).,Medium,Pass
+TC009,Dashboard,Verify Dashboard page title,1. Login to app. 2. Check title.,Title should include 'Dashboard'.,Low,Pass
+TC010,Dashboard,Verify Side Menu visibility,1. Login. 2. Check left side navigation menu.,Menu items like Admin, PIM, Leave, Time etc. should be visible.,Medium,Pass
+TC011,Dashboard,Verify Dashboard stats visibility,1. Login. 2. Check 'Time at Work' or 'My Actions' cards.,Dynamic widgets should be visible.,Low,Pass
+TC012,Navigation,Verify Admin module link,1. Click 'Admin' in side menu.,Admin management page should load.,High,Pass
+TC013,Navigation,Verify PIM module link,1. Click 'PIM' in side menu.,Employee list/PIM page should load.,High,Pass
+TC014,Navigation,Verify Leave module link,1. Click 'Leave' in side menu.,Leave management page should load.,Medium,Pass
+TC015,Navigation,Verify Time module link,1. Click 'Time' in side menu.,Time tracking page should load.,Medium,Pass
+TC016,Navigation,Verify Recruitment module link,1. Click 'Recruitment' in side menu.,Recruitment page should load.,Medium,Pass
+TC017,Navigation,Verify My Info module link,1. Click 'My Info' in side menu.,Personal details page should load.,High,Pass
+TC018,PIM,Verify 'Add Employee' button,1. Go to PIM. 2. Click 'Add' button.,Form to add employee should open.,High,Pass
+TC019,PIM,Verify mandatory fields in Add Employee,1. Go to Add Employee. 2. Leave First Name empty. 3. Click Save.,Error 'Required' should appear below First Name.,High,Pass
+TC020,PIM,Verify adding a new employee,1. Fill First Name, Middle Name, Last Name. 2. Click Save.,Employee record should be created and redirected to Personal Details.,High,Pass
+TC021,PIM,Verify searching for an employee by name,1. Go to Employee List. 2. Enter existing employee name. 3. Click Search.,Employee record should appear in the results table.,High,Pass
+TC022,PIM,Verify searching for an employee by ID,1. Go to Employee List. 2. Enter existing employee ID. 3. Click Search.,Employee record should appear in the results table.,High,Pass
+TC023,PIM,Verify deleting an employee,1. Go to Employee List. 2. Check one checkbox. 3. Click 'Delete Selected'.,Confirmation popup should appear and employee should be deleted.,Medium,Pass
+TC024,PIM,Verify updating employee details,1. Search and edit an employee. 2. Change Last Name. 3. Click Save.,Success message should appear and name should be updated.,High,Pass
+TC025,PIM,Verify uploading employee photograph,1. Go to Add Employee. 2. Click on Profile Picture placeholder. 3. Upload a file.,Image preview should update with the uploaded file.,Medium,Pass
+TC026,PIM,Verify 'Custom Fields' section,1. Edit an employee. 2. Check for 'Custom Fields' tab.,Custom Fields section should load correctly.,Low,Pass
+TC027,PIM,Verify 'Job' details update,1. Edit an employee. 2. Go to 'Job' tab. 3. Change Job Title. 4. Click Save.,Job details should be updated.,Medium,Pass
+TC028,PIM,Verify 'Report-to' section,1. Edit an employee. 2. Go to 'Report-to' tab.,Supervisor/Subordinate details should be manageable.,Low,Pass
+TC029,Admin,Verify user search by Role,1. Go to Admin -> User Management. 2. Select User Role 'Admin' or 'ESS'. 3. Click Search.,Results should match the selected role.,High,Pass
+TC030,Admin,Verify user search by Status,1. Go to Admin -> User Management. 2. Select Status 'Enabled' or 'Disabled'. 3. Click Search.,Results should match the selected status.,Medium,Pass
+TC031,Admin,Verify adding a new system user,1. Go to Admin -> User Management. 2. Click Add. 3. Fill required details (Role, Employee Name, Username, Status, Password). 4. Click Save.,New system user should be created.,High,Pass
+TC032,Admin,Verify password strength indicator,1. Go to Add User screen. 2. Enter a simple password.,Strength meter should update (e.g. Weak/Medium/Strong).,Low,Pass
+TC033,Admin,Verify deleting a system user,1. Search for a user. 2. Click delete icon. 3. Confirm deletion.,User should be removed from the system.,Medium,Pass
+TC034,Admin,Verify 'Organization' submenu links,1. Expand 'Organization' in Admin menu. 2. Check for General Information, Locations, Structure.,Submenu items should be clickable.,Low,Pass
+TC035,Admin,Verify 'Job' submenu links,1. Expand 'Job' in Admin menu. 2. Check for Job Titles, Pay Grades etc.,Submenu items should be clickable.,Low,Pass
+TC036,Admin,Verify searching for non-existent user,1. Enter random username in Search. 2. Click Search.,Table should display 'No Records Found'.,Medium,Pass
+TC037,Admin,Verify 'Configuration' submenu,1. Expand 'Configuration' in Admin menu.,Email Configuration, Social Media Login, LDAP should be visible.,Low,Pass
+TC038,Admin,Verify updating system user role,1. Edit an existing user. 2. Change Role. 3. Click Save.,User role should change successfully.,Medium,Pass
+TC039,UI,Verify logo visibility,1. Open Login page.,OrangeHRM logo should be visible on the top-left.,Low,Pass
+TC040,UI,Verify footer texts,1. Scroll to the bottom.,Copyright text and company link should be present.,Low,Pass
+TC041,UI,Verify responsive design (Mobile view),1. Resize browser to mobile width (less than 768px).,Side menu should collapse into a 'Hamburger' icon.,Medium,Pass
+TC042,UI,Verify responsive design (Tablet view),1. Resize browser to tablet width (between 768px and 1024px).,Layout should adjust without text overlapping.,Medium,Pass
+TC043,API,Verify GET List Users API (Reqres),1. Send GET request to https://reqres.in/api/users?page=2.,Status code 200 and list of users should be returned.,High,Pass
+TC044,API,Verify POST Create User API (Reqres),1. Send POST with {'name': 'QA User', 'job': 'Tester'}.2.,Status code 201 and user object with ID should be returned.,High,Pass
+TC045,API,Verify GET Single User (Reqres),1. Send GET to https://reqres.in/api/users/2.,Details of user with ID 2 should be returned.,Medium,Pass
+TC046,API,Verify GET User Not Found (Negative),1. Send GET to https://reqres.in/api/users/23.,Status code 404 should be returned.,Medium,Pass
+TC047,API,Verify PUT Update User (Reqres),1. Send PUT to https://reqres.in/api/users/2 with new job.,Status code 200 and updated job should be returned.,Medium,Pass
+TC048,API,Verify DELETE User (Reqres),1. Send DELETE to https://reqres.in/api/users/2.,Status code 204 should be returned.,Medium,Pass
+TC049,Performance,Measure response time for Login,1. Use JMeter to hit login page with 10 users concurrently.,Average response time should be less than 2s.,High,Pass
+TC050,Performance,Simulate 50 users on Dashboard,1. Use JMeter to hit Dashboard page with 50 concurrent users.,System should handle the load without dropping requests (0% error rate).,Medium,Pass
+TC051,Cross Browser,Verify Login on Firefox,1. Open Login page on Firefox browser.,Page layout and login should work correctly.,High,Pass
+TC052,Cross Browser,Verify Login on Edge,1. Open Login page on Edge browser.,Page layout and login should work correctly.,High,Pass

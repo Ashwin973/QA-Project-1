@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+<!--
+    testng.xml
+    Tells TestNG WHICH tests to run and in WHAT ORDER.
+    Run all tests: mvn test
+-->
+
+<suite name="Dual-Site Automation Suite" verbose="1">
+
+    <!-- ── Listeners (Generates Extent Reports) ── -->
+    <listeners>
+        <listener class-name="utils.TestListener"/>
+    </listeners>
+
+    <!-- ── Selenium UI Tests ── -->
+    <test name="Login Tests">
+        <classes>
+            <class name="tests.LoginTest"/>
+        </classes>
+    </test>
+
+    <!-- ── API Tests ── -->
+    <test name="API Tests">
+        <classes>
+            <class name="api.ApiTest"/>
+        </classes>
+    </test>
+
+    <!-- ── Swag Labs (E-commerce) Tests ── -->
+    <test name="Swag Labs Tests">
+        <classes>
+            <class name="tests.SwagCheckoutTest"/>
+            <class name="tests.SwagFunctionalTests"/>
+        </classes>
+    </test>
+
+</suite>

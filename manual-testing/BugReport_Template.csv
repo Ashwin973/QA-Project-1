@@ -1,0 +1,6 @@
+Bug ID,Summary,Steps to Reproduce,Expected Result,Actual Result,Severity,Priority,Status,Reported By
+BUG001,Login button not working on mobile view,1. Open mobile browser. 2. Enter creds. 3. Click Login.,User should login.,Login button is unclickable due to overlay.,High,P1,Open,QA Engineer
+BUG002,Incorrect error message for empty password,1. Enter username. 2. Leave password empty. 3. Login.,Error 'Required'.,Error 'Invalid credentials' displayed.,Low,P3,Fixed,QA Engineer
+BUG003,Employee name not updating in Header after change,1. Edit My Info. 2. Change name. 3. Save.,Top-right name updates.,Old name persists until refresh.,Medium,P2,Open,QA Engineer
+BUG004,API returns null for invalid job ID,1. Send GET to /api/jobs/999.,Error message JSON.,Null value in response.,Medium,P2,New,QA Engineer
+BUG005,Dashboard chart overlaps on tablet view,1. Open Dashboard on Tablet.,Chart is responsive.,Chart overlaps side menu.,Medium,P2,Open,QA Engineer
